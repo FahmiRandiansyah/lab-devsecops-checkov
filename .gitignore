@@ -1,0 +1,7 @@
+# Virtual environment & cache Python
+.venv/
+__pycache__/
+
+# Hasil laporan pemindaian Checkov
+*.sarif
+scan-*.json
